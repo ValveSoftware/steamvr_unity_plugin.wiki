@@ -7,8 +7,8 @@
 | k_EButton_SteamVR_Touchpad | Touchpad Down    | N/A               | Touchpad?             |
 | k_EButton_SteamVR_Trigger  | Trigger          | Trigger           | Trigger               |
 | k_EButton_SteamVR_Trigger  | Trigger          | Trigger           | Trigger               |
-| k_EButton_Axis0            | Touchpad?        | Joystick Left(?)  | ???                   |
-| k_EButton_Axis1            | Touchpad?        | Joystick Right(?) | ???                   |
+| k_EButton_Axis0            | Touchpad?        | Joystick          | ???                   |
+| k_EButton_Axis1            | Touchpad?        | ???               | ???                   |
 | k_EButton_Axis2            | ???              | ???               | ???                   |
 | k_EButton_Axis3            | ???              | ???               | ???                   |
 | k_EButton_Axis4            | ???              | ???               | ???                   |
